@@ -1,0 +1,88 @@
+html, body{
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    min-height: 100%;
+    background-color: rgb(5, 6, 78);
+}
+
+.Tittle-1, .Tittle-2, h2, p {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.Tittle-1{
+    text-align: center;
+    padding: 3px;
+    background-repeat: no-repeat;
+    color: white;
+
+}
+
+.Tittle-2{
+    text-align: center;
+    color: white;
+}
+
+h2{
+    color: darkgray;
+}
+
+p{
+    color: white;
+}
+
+.container{
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    padding: 0 20px;
+}
+
+.bloco1, .bloco2{
+    flex: 1;
+    min-width: 300px;
+    width: 48%;
+}
+
+.bloco1 img, .bloco2 img{
+    width: 700px;
+    height: 320px;
+    max-width: 650px;
+    object-fit: cover;
+}
+
+@media (max-widht: 768px){
+
+    .container{
+        flex-direction: column;
+    }
+
+    .bloco1, .bloco2{
+        width: 100%;
+    }
+}
+
+.seta-esquerda{
+
+    position: fixed;
+    bottom: 10px;
+    left: 20px;
+}
+
+.seta-esquerda img{
+    width: 50px;
+    height: auto;
+}
+
+.seta-direita{
+    position: fixed;
+    bottom: 10px;
+    right: 20px;
+}
+
+.seta-direita img{
+    width: 50px;
+    height: auto;
+}
